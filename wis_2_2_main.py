@@ -28,7 +28,7 @@ class controller():
 
 
 def main():
-  model=systems.balance_ball()
+  model=systems.stacked_inverted_pendulum(num_pendulum= 2)
   control = controller()
   simulation = util.simulation(model=model,timestep=timestep)
   simulation.setCost()
